@@ -1,0 +1,32 @@
+button[id="create-order-button"] {
+    position: absolute;
+    right: 3em;
+    bottom: 3em;
+
+}
+
+div[class="requirements-text"] {
+    position: absolute;
+    top: 8em;
+
+}
+
+div[class="left-side"] {
+    position: absolute;
+    left: 8em;
+
+}
+
+div[class="right-side"] {
+    position: absolute;
+    right: 8em;
+
+}
+
+h2 {
+    color: #FAEBD7
+}
+
+p {
+    color: #C8AD7F
+}

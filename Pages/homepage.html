@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="../CSS/overallCSS.css">
+    <link rel="stylesheet" href="../CSS/homepageCSS.css">
+    <script src="../Scripts/homepageJS.js"></script>
+    <h1><b>Order Recommendation</b></h1>
+</head>
+<body>
+
+    <div class="choose-type-container">
+        <h2><u>Choose Recommendation Type:</u></h2><br><br>
+        <div class="regular-container">
+            <button onclick="regularOrder()">Regular:</button><br>
+            <p>Gives a 'Regular' order based on your previous orders</p><br><br>
+        </div>
+        <div class="new-container">
+            <button onclick="newOrder()">New:</button><br>
+            <p>Gives a brand new order recommendation</p><br><br>
+        </div>
+        <div class="custom-container">
+            <button onclick="customOrder()">Custom:</button><br>
+            <p>Gives an order recommendation based on specific requirements</p>
+        </div>
+    </div>
+
+    <a id="logout" class="nav-link" href="../index.html">Logout</a>
+    
+</body>
+</html>

@@ -1,0 +1,77 @@
+/*overall CSS is applied to all pages for consistent style*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(45deg, #1f1c2c, #928DAB);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+label {
+    color: white;
+    font-size: 1em;
+}
+
+a {
+    color: #98FB98;
+    font-size: large;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    text-align: right;
+    display: block;
+    margin-top: 10px;
+}
+
+a:hover {
+    color: white;
+}
+
+button{
+    background: linear-gradient(90deg, #928DAB, #1f1c2c);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #1f1c2c, #928DAB);
+}
+
+h1 {font-family:Verdana;
+    padding: 1em;
+    position: relative;
+    text-align: center;
+
+}
+
+a[id="logout"] {
+    color: #800000;
+    position: absolute;
+    right: 1em;
+    top: 1em;
+}
+
+a:hover[id="logout"] {
+    color: white;
+}
+
+button[id="back-button"] {
+    position: absolute;
+    left: 1em;
+    top: 1em;
+}

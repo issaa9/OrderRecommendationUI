@@ -1,0 +1,25 @@
+div[class="order-text"] {
+    position: absolute;
+    top: 10em;
+
+}
+
+div[class="left-text"] {
+    position: absolute;
+    left: 0.01em;
+
+}
+
+div[class="right-text"] {
+    position: absolute;
+    right: 0.01em;
+
+}
+
+h2 {
+    color: #FAEBD7
+}
+
+p {
+    color: #C8AD7F
+}

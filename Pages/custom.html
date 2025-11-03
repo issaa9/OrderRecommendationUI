@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Custom Order Page</title>
+    <link rel="stylesheet" href="../CSS/overallCSS.css">
+    <link rel="stylesheet" href="../CSS/customCSS.css">
+    <script src="../Scripts/back.js"></script>
+    <script src="../Scripts/customJS.js"></script>
+    <h1><b>Choose Custom Order Requirements</b></h1>
+</head>
+<body>
+    <a id="logout" class="nav-link" href="../index.html">Logout</a>
+    <button id="back-button" onclick="toHome()"> Back </button>
+    <button id="create-order-button" onclick="toCustomised()"> Create Order</button>
+
+    <div class="requirements-text">
+        <h2><u>Tick the boxes based on your preferences to customise your order recommendation</u></h2><br>
+        <div class="left-side">
+            <p>Cut: (Choose one MAX)</p>
+            <input type="checkbox" id="cut1" name="cut" onclick="onlyOneCut(this)" value="Rump">
+            <label for="cut1">Rump</label><br>
+            <input type="checkbox" id="cut2" name="cut" onclick="onlyOneCut(this)" value="Ribeye">
+            <label for="cut2">Ribeye</label><br>
+            <input type="checkbox" id="cut3" name="cut" onclick="onlyOneCut(this)" value="T-bone">
+            <label for="cut3">T-bone</label><br>
+            <input type="checkbox" id="cut4" name="cut" onclick="onlyOneCut(this)" value="Sirloin">
+            <label for="cut4">Sirloin</label><br>
+            <input type="checkbox" id="cut5" name="cut" onclick="onlyOneCut(this)" value="Fillet">
+            <label for="cut5">Fillet</label><br>
+            <input type="checkbox" id="cut6" name="cut" onclick="onlyOneCut(this)" value="Porterhouse">
+            <label for="cut6">Porterhouse</label><br><br>
+
+            <p>Cook: (Choose one MAX)</p>
+            <input type="checkbox" id="cook1" name="cook" onclick="onlyOneCook(this)" value="Blue">
+            <label for="cook1">Blue</label><br>
+            <input type="checkbox" id="cook2" name="cook" onclick="onlyOneCook(this)" value="Rare">
+            <label for="cook2">Rare</label><br>
+            <input type="checkbox" id="cook3" name="cook" onclick="onlyOneCook(this)" value="Medium-Rare">
+            <label for="cook3">Medium-Rare</label><br>
+            <input type="checkbox" id="cook4" name="cook" onclick="onlyOneCook(this)" value="Medium">
+            <label for="cook4">Medium</label><br>
+            <input type="checkbox" id="cook5" name="cook" onclick="onlyOneCook(this)" value="Medium-Well">
+            <label for="cook5">Medium-Well</label><br>
+            <input type="checkbox" id="cook6" name="cook" onclick="onlyOneCook(this)" value="Well Done">
+            <label for="cook6">Well Done</label>
+
+        </div>
+
+        <div class="right-side">
+
+            <p>Sides:</p>
+            <input type="checkbox" id="side1" name="side1" value="Chips/Fries">
+            <label for="side1">Chips/Fries</label><br>
+            <input type="checkbox" id="side2" name="side2" value="Pasta">
+            <label for="side2">Pasta</label><br>
+            <input type="checkbox" id="side3" name="side3" value="Rice">
+            <label for="side3">Rice</label><br>
+            <input type="checkbox" id="side4" name="side4" value="Mash">
+            <label for="side4">Mash</label><br>
+            <input type="checkbox" id="side5" name="side5" value="Garlic Bread">
+            <label for="side5">Garlic Bread</label><br><br><br>
+
+            <p>Other:</p>
+            <input type="checkbox" id="other1" name="other1" value="Boneless">
+            <label for="other1">Boneless</label><br>
+            <input type="checkbox" id="other2" name="other2" value="No Fat">
+            <label for="other2">No Fat</label><br>
+            <input type="checkbox" id="other3" name="other3" value="No Pink">
+            <label for="other3">No Pink</label><br>
+
+
+        </div>
+    </div>
+</body>
+</html>
